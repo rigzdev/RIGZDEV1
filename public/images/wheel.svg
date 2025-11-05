@@ -1,0 +1,152 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer ring -->
+  <circle cx="300" cy="300" r="290" fill="url(#wheelGradient)" stroke="#444" stroke-width="2"/>
+
+  <!-- Inner circle -->
+  <circle cx="300" cy="300" r="220" fill="#111" stroke="#333" stroke-width="3"/>
+
+  <!-- Prize segments text - positioned around the wheel -->
+  <g font-family="Manrope, sans-serif" font-weight="600" font-size="18" fill="white" text-anchor="middle">
+    <!-- Top -->
+    <g transform="translate(300, 60)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Top Right -->
+    <g transform="translate(460, 110) rotate(45, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">1</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Right -->
+    <g transform="translate(540, 300)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">2.5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Bottom Right -->
+    <g transform="translate(460, 490) rotate(-45, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">REWARD</text>
+      <text y="35" font-size="12">ALX2</text>
+    </g>
+
+    <!-- Bottom -->
+    <g transform="translate(300, 540)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">1.5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Bottom Left -->
+    <g transform="translate(140, 490) rotate(45, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Left -->
+    <g transform="translate(60, 300)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">0.5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Top Left -->
+    <g transform="translate(140, 110) rotate(-45, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">2.5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <!-- Additional segments -->
+    <g transform="translate(380, 140) rotate(22.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">0.3</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <g transform="translate(520, 220) rotate(67.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">1</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <g transform="translate(520, 380) rotate(-67.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">REWARD</text>
+      <text y="35" font-size="12">ALX2</text>
+    </g>
+
+    <g transform="translate(380, 460) rotate(-22.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">0.3</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <g transform="translate(220, 460) rotate(22.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">2</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <g transform="translate(80, 380) rotate(67.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">3</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <g transform="translate(80, 220) rotate(-67.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">2.5</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+
+    <g transform="translate(220, 140) rotate(-22.5, 0, 0)">
+      <text y="0" fill="url(#textGradient)">|||</text>
+      <text y="20" font-size="14">1</text>
+      <text y="35" font-size="12">SOLANA</text>
+    </g>
+  </g>
+
+  <!-- Center circle -->
+  <circle cx="300" cy="300" r="100" fill="#1a1a1a" stroke="#555" stroke-width="2"/>
+  <circle cx="300" cy="300" r="80" fill="#0a0a0a"/>
+
+  <!-- Segment dividers -->
+  <g stroke="#333" stroke-width="1" opacity="0.5">
+    <line x1="300" y1="50" x2="300" y2="200" />
+    <line x1="460" y1="110" x2="360" y2="210" />
+    <line x1="520" y1="260" x2="370" y2="310" />
+    <line x1="460" y1="460" x2="360" y2="360" />
+    <line x1="300" y1="520" x2="300" y2="370" />
+    <line x1="140" y1="460" x2="240" y2="360" />
+    <line x1="80" y1="300" x2="230" y2="300" />
+    <line x1="140" y1="140" x2="240" y2="240" />
+    <line x1="380" y1="150" x2="330" y2="220" />
+    <line x1="500" y1="220" x2="370" y2="280" />
+    <line x1="500" y1="380" x2="370" y2="320" />
+    <line x1="380" y1="450" x2="330" y2="380" />
+    <line x1="220" y1="450" x2="270" y2="380" />
+    <line x1="100" y1="380" x2="230" y2="320" />
+    <line x1="100" y1="220" x2="230" y2="280" />
+    <line x1="220" y1="150" x2="270" y2="220" />
+  </g>
+
+  <defs>
+    <linearGradient id="wheelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a2a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0a0a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#19FB9B;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#5497D5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9945FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
